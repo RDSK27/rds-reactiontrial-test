@@ -1,5 +1,5 @@
 /* RDS Reaction Trial - Service Worker */
-var CACHE = 'reactiontrial-v82';
+var CACHE = 'reactiontrial-v83';
 var ASSETS = [
   './',
   './index.html',
